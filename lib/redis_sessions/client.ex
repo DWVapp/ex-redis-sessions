@@ -90,7 +90,7 @@ defmodule RedisSessions.Client do
   """
   @spec get(app, token) :: {:ok, session} | {:error, String.t()}
   def get(app, token) do
-    GenServer.call(__MODULE__, {:get, {app, token, false}})
+    GenServer.call(__MODULE__, {:get, {app, token, false}}, 20000)
   end
 
   @doc """

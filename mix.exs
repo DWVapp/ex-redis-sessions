@@ -61,7 +61,8 @@ defmodule RedisSessions.Mixfile do
       {:earmark, "~> 1.2", only: [:docs, :dev]},
       {:ex_doc, "~> 0.16", only: [:docs, :dev]},
       {:credo, "~> 1.5", only: [:dev, :test]},
-      {:excoveralls, "~> 0.7", only: [:dev, :test]}
+      {:excoveralls, "~> 0.7", only: [:dev, :test]},
+      {:meck, "~> 0.9.2", only: :test}
     ]
   end
 end
